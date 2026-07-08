@@ -24,7 +24,7 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    background-color: #f5f2f2;
+    background-color: #ad86ab;
 }
 
 main {
@@ -35,19 +35,19 @@ main {
 }
 
 .cabecalho-link {
-    color: #fff;
+    color: #b868ae;
     text-decoration: none;
 }
 
 h1 {
-    color: #fff;
+    color: #c76a9e;
     font-size: 24px;
 }
 
 footer {
-    background-color: #7e3e1c;
+    background-color: #a30bab;
     padding: 15px 25px;
-    color: #fff;
+    color: #d06cdc;
 }
 
 .cartao-interno {
